@@ -14,3 +14,6 @@ def product_list(request):
 
     # Return JSON response
     return JsonResponse(products, safe=False)
+    
+
+
